@@ -32,4 +32,4 @@ An interactive, mobile-friendly English & IT grammar learning web application in
 ```
 
 ## Author
-**Gideon Boloni Siahaan** — Computer Engineering, Politeknik Negeri Medan
+**Gideon Boloni Siahaan** Computer Engineering, Politeknik Negeri Medan
